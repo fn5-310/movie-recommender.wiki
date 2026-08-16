@@ -1,1 +1,18 @@
-Currently a WIP.
+Listed below are the current team members, and their contributions to the project (not including code reviews):
+
+## Crynner (*Calvin Shih*)
+- Implemented test libraries and example test files
+- Implemented markdown template for pull requests
+- Added 4 markdown templates for issues (bug report, feature request, key task, doc changes)
+- Created `README`, `CONTRIBUTING`, and `CODE_OF_CONDUCT` doc files
+
+## harrywu23 (*Harry Wu*)
+- Converted client-side to TypeScript
+- Implemented search bar component on frontend
+
+## willjinjin (*Will Jin*)
+- Created initial project template
+
+## Comrademonke (*Vincent Ung*)
+
+## MonkePeek (*George Talukder*)
