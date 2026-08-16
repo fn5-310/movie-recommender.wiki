@@ -1,4 +1,4 @@
-This page documents instances of not following the intended workflow during development. The issue is noted, and also listed is the action taken to ensure that it doesn't happen again.
+This page documents instances of not following the intended workflow during development. The issue is noted, as well as the action taken to ensure that it doesn't happen again.
 
 ---
 ## Using a shared-repo model instead of fork-and-pull
@@ -16,7 +16,7 @@ Similar to above, many of the team didn't know what or how to squash merge. The 
 
 ---
 ## Not implementing test cases for code implementations
-The requirement for test cases wasn't clarified within the team for a while, until some time after merging the template onto `main`. Many of the team weren't familiar with Node or the MERN stack, and we generally were unsure of how to proceed in regard to creating tests.
+The requirement for test cases wasn't clarified within the team for a while, until some time after merging the template onto `main`. Many members of the team weren't familiar with Node or the MERN stack, and we generally were unsure of how to proceed in regard to creating tests.
 
 One member of the team did research and found `vitest` as a potential testing framework that would work for the project. However, because no one had used this before, it was crucial to do some sandboxing to ensure
 - (a) this was suitable for the project and
@@ -29,5 +29,14 @@ Regarding the search bar component, there were some basic test cases added for t
 ---
 ## Not having corresponding issue with PR
 
+Of the pull requests that were merged into the organisation's `main`, two did not have a corresponding issue.
+
+The first was the initial template merge, which as previously mentioned we were focused on having a template, and with less regard to the proper workflow; at this point we would've considered there's no actual "issue" to assign, so the merge would've gone through regardless. Since then, we've reconsidered the approach and created labels to denote key tasks, therefore we can justify tasks being documented in GitHub issues.
+
+The second time was the aforementioned SonarCloud badge on the `README.md`. This didn't have a particularly valuable addition aside from having a display to look more official, such as other repositories which often have multiple badges. As it was a quick one-line addition that didn't affect the code, we did not have an issue for it. While technically incorrect for workflow, the impact is small enough to not affect the project detrimentally. Furthermore, we do not intend to include any other badges, therefore this circumstance is an exception, and will not occur again.
+
 ---
-### Not using issue/PR templates
+## Not using issue/PR templates
+
+---
+## Merge-pulling vs Rebasing
