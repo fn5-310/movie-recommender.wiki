@@ -37,6 +37,12 @@ The second time was the aforementioned SonarCloud badge on the `README.md`. This
 
 ---
 ## Not using issue/PR templates
+Before the issue/PR templates were created and merged, the formatting of the pull requests and issues were inconsistent and lacking, on occasion being entirely empty. This is no longer an issue because the issue templates are expansive enough to go over most cases, and the PR template is automatically provided and reasonably well-encompassing for the information the code reviewer needs to know. Nonetheless, the team was briefed to always use the pull request template, and to properly format their issues should they choose to forgo the issue templates for any reason, being as informative and concise as possible.
 
 ---
-## Merge-pulling vs Rebasing
+## Closing Wrong Issues
+In one instance, the closing keywords were applied to the incorrect issue when a PR was merged into main. Somehow, the issue was also able to be closed from a merge in a fork repo that didn't interact with the organisation repo at all. The issue was reverted with justification, and the correct issue closed.
+
+This happened a second time for the exact same issue and similar pull request, but this was also reverted.
+
+From this, the team and the person who caused the initial problem were prompted to double-check the issue they link to their PR is correct, and to edit their comment if need be.
