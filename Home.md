@@ -5,6 +5,6 @@ This wiki denotes the project documentation, largely consisting of:
 - Mistakes made in the process of development, 
 - Group meeting minutes
 
-If you'd like to contribute, thank you very much! Please refer to the [Contributing Guidelines](null/) document.
+Currently we don't require contribution to the wiki, but if you want to contribute to the project, or point out any document issues, please refer to the [Contributing Guidelines](CONTRIBUTING.md) document.
 
-Please also look through our [Code of Conduct](null/) for expected behaviour when interacting/contributing with the project.
+Please also look through our [Code of Conduct](CODE_OF_CONDUCT.md) for expected behaviour when interacting/contributing with the project.
