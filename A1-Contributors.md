@@ -5,6 +5,7 @@ Listed below are the current team members, and their contributions to the projec
 - Implemented markdown template for pull requests
 - Added 4 markdown templates for issues (bug report, feature request, key task, doc changes)
 - Created `README`, `CONTRIBUTING`, and `CODE_OF_CONDUCT` doc files
+- Added random movie button
 
 ## harrywu23 (*Harry Wu*)
 - Converted client-side to TypeScript
@@ -14,5 +15,10 @@ Listed below are the current team members, and their contributions to the projec
 - Created initial project template
 
 ## Comrademonke (*Vincent Ung*)
+- Added dynamic movie details page
 
 ## MonkePeek (*George Talukder*)
+- Added movie search filter
+
+## ivanyuch (*Ivan Yu*)
+- Added movie recommendations in movie details page
