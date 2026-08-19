@@ -28,6 +28,8 @@ While we have adopted the default issue labels as they have fit into the project
 The issue approval process is done in-person and online. During weekly meeting team members bring forward the additional features that they want to add, and the team reviews if it is worth pursuing considering time constraints and their additional workload. Issues can also be approved online, via group discussion, and typically approved before the issue is posted. In some select instances, an issue posted may have a comment indicating approval, if it were not discussed beforehand. This is still valid, and was likely done in the interest of time, not having to wait until the next meeting to discuss further.
 
 ## AI Usage
-AI was used for development to assist in the creating of
+AI was used for development to assist in the creating of the boilerplate code that served as the template that all team members worked from. Furthermore, many team members used AI for guidance in their allocated tasks, to solve the best method for an implementation given time constraints, and troubleshoot common errors. This was especially valuable as many team members have never used Node, much less the MERN stack before, therefore this was their first time needing to familiarise with the new concepts.
+
+AI was also used on some occasion for code review, for pointing out immediately blatant errors, speeding up workflow when no members were available.
 
 AI was **not** used for documentation; the wiki, `README.md`, `CONTRIBUTING.md` and `CODE_OF_CONDUCT.md` are all manually drafted and edited.
