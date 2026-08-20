@@ -24,3 +24,4 @@ Listed below are the current team members, and their contributions to the projec
 
 ## ivanyuch (*Ivan Yu*)
 - Added movie recommendations in movie details page
+- Added expandable reviews in movie details page, 
