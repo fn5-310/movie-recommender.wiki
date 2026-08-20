@@ -20,7 +20,9 @@ Listed below are the current team members, and their contributions to the projec
 - Added dynamic movie details page
 
 ## MonkePeek (*George Talukder*)
-- Added movie search filter
+- Implemented filter/discover feature: genre, actor, year, rating, sort, and active-filter chips
+- Combined filters with free-text search
+- Added corresponding test coverage
 
 ## ivanyuch (*Ivan Yu*)
 - Added movie recommendations in movie details page
