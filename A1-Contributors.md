@@ -6,6 +6,7 @@ Listed below are the current team members, and their contributions to the projec
 - Added 4 markdown templates for issues (bug report, feature request, key task, doc changes)
 - Created `README`, `CONTRIBUTING`, and `CODE_OF_CONDUCT` doc files
 - Added random movie button
+- Centralised `.env` location to project root (refactor)
 
 ## harrywu23 (*Harry Wu*)
 - Converted client-side to TypeScript
