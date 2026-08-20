@@ -14,6 +14,8 @@ The second instance was when adding the SonarCloud quality gate badge to the `RE
 ## Using a merge commit vs squashing
 Similar to above, many of the team didn't know what or how to squash merge. The two earliest PRs were merge commits, before the team learned of the requirement to squash, and we were briefed in a weekend and in online messages how the workflow should be, including squashing to merge. This has been effective up to this point, and all PRs since then have been squash-merged.
 
+A more recent incident of this occurring was done without consideration, possibly in regards to other project happening concurrently that don't require squash merging. To rememdy this, the option to merge-commit was disabled, as the brief seems to specify specifically for squash merging in all cases - therefore other methods aren't needed.
+
 ---
 ## Not implementing test cases for code implementations
 The requirement for test cases wasn't clarified within the team for a while, until some time after merging the template onto `main`. Many members of the team weren't familiar with Node or the MERN stack, and we generally were unsure of how to proceed in regard to creating tests.
