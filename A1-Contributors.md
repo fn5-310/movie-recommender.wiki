@@ -18,7 +18,10 @@ Listed below are the current team members, and their contributions to the projec
 - Created initial project template
 
 ## Comrademonke (*Vincent Ung*)
-- Added dynamic movie details page
+- Added dynamic movie details page with poster, title, genres, rating, cast (headshots + character names), runtime, overview, and release date
+- Added persistent search bar
+- Set up the client-side routing scaffold for the dynamic /movie/:id route
+- Added error/not found fallback states with error message and a back button
 
 ## MonkePeek (*George Talukder*)
 - Implemented filter/discover feature: genre, actor, year, rating, sort, and active-filter chips
