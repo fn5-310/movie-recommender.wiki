@@ -10,6 +10,9 @@ Listed below are the current team members, and their contributions to the projec
 ## harrywu23 (*Harry Wu*)
 - Converted client-side to TypeScript
 - Implemented search bar component on frontend
+- Refactored CSS files that were unused/redundant
+- Implemented Sonar and Snyk
+- 
 
 ## willjinjin (*Will Jin*)
 - Created initial project template
