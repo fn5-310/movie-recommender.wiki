@@ -24,6 +24,9 @@ While we have adopted the default issue labels as they have fit into the project
 - `key task`- A major task as noted in the original Project Proposal, a key function for the website to fit the initial vision. Issues under this label will also define under which milestone (A1/A2) they are to be completed.
 - `refactor` - Any change required to code that doesn't change external behaviour e.g. strict TS checking, restructuring, etc.
 
+## Issue Types without Templates
+For any issues that need to be submitted that don't have any relevant template, the issuer should strive to keep the formatting as even and consistent with the existing issue templates as possible.
+
 ## Issue Approval Process
 The issue approval process is done in-person and online. During weekly meeting team members bring forward the additional features that they want to add, and the team reviews if it is worth pursuing considering time constraints and their additional workload. Issues can also be approved online, via group discussion, and typically approved before the issue is posted. In some select instances, an issue posted may have a comment indicating approval, if it were not discussed beforehand. This is still valid, and was likely done in the interest of time, not having to wait until the next meeting to discuss further.
 
