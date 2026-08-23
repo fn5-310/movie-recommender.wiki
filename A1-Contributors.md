@@ -5,9 +5,10 @@ Listed below are the current team members, and their contributions to the projec
 - Implemented markdown template for pull requests
 - Added 4 markdown templates for issues (bug report, feature request, key task, doc changes)
 - Created `README`, `CONTRIBUTING`, and `CODE_OF_CONDUCT` doc files
-- Added random movie button
+- Added random movie button and associated styling
 - Centralised `.env` location to project root (refactor)
 - Implemented basic clustering with react-force
+- Sanitising repo of unused template files
 
 ## harrywu23 (*Harry Wu*)
 - Converted client-side to TypeScript
