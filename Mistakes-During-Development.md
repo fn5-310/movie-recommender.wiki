@@ -48,3 +48,13 @@ In one instance, the closing keywords were applied to the incorrect issue when a
 This happened a second time for the exact same issue and similar pull request, but this was also reverted.
 
 From this, the team and the person who caused the initial problem were prompted to double-check the issue they link to their PR is correct, and to edit their comment if need be.
+
+--
+## Potential Improvements
+Although these features weren't explicitly required by the assignment, the project may have benefited by enforcing uniformity for the below actions:
+
+### Branch Name Conventions
+Although the general concept of branch naming is familiar enough, it is not uniform between all contributors. Some people use category prefixes (e.g. `feature/` or `fix/`), while others do not. Having this be clear would've set a very uniform precedent for documentation and future contributors.
+
+### Code review Uniformity
+There was no defined protocol for how to conduct a code review. While we believe all members acted in good faith and performed to the best of their ability, this standard isn't set consistently, and in some cases may have added minor bugs between contributions. Having a clear list as a reviewer, to check through, ensuring the bare minimum (or even enforcing some aspects, such as checking for sufficient comments) would've led to a better structure, and thereby more of a smooth review process.
