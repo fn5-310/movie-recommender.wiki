@@ -7,15 +7,18 @@ Listed below are the current team members, and their contributions to the projec
 - Created `README`, `CONTRIBUTING`, and `CODE_OF_CONDUCT` doc files
 - Added random movie button
 - Centralised `.env` location to project root (refactor)
+- Implemented basic clustering with react-force
 
 ## harrywu23 (*Harry Wu*)
 - Converted client-side to TypeScript
 - Implemented search bar component on frontend
 - Refactored CSS files that were unused/redundant
 - Implemented Sonar and Snyk
+- Implemented basic clustering with react-force
 
 ## willjinjin (*Will Jin*)
 - Created initial project template
+- Designed the UI and layout of app and components using Figma
 
 ## Comrademonke (*Vincent Ung*)
 - Added dynamic movie details page with poster, title, genres, rating, cast (headshots + character names), runtime, overview, and release date
