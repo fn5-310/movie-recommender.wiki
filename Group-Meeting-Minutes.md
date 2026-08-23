@@ -1,5 +1,10 @@
 This page documents the summary notes for in person meetings throughout development of the project.
 
+## 23/08/2026 Meeting Notes
+- Devising demo presentation structure
+- Allocating team members for remaining open PRs
+- Ensuring all team members have sufficient contributions (2 PRs, 2 code reviews)
+
 ## 18/08/2026 Meeting Notes
 - Setup Snyk on repository and run analysis
 - Allocating remaining tasks
