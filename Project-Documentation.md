@@ -3,6 +3,11 @@ This page documents extra details of the project's development that don't fit in
 ## SonarQube
 SonarQube was used in the project, both as a recommended linter extension when using an IDE, and also SonarCloud which provides a pre-merge check for security implications. We integrated this as soon as we were able to, and it has helped to keep our code more secure.
 
+<img width="735" height="436" alt="image" src="https://github.com/user-attachments/assets/9e1c9d80-fda3-462a-8c54-cc00c2fc715d" />
+
+The above screenshot show SonarCloud returning no errors, as of the newest release tag.
+
+
 ## Snyk
 Snyk is a platform used to find security vulnerabilities in the packages used. As shown from the image below, there were no vulnerabilities associated with the project, in any of the package files. A potential reason for this is that node.js has its own vulnerability checker against a public database via `npm audit`. Therefore, most of the packages now have two levels of scrutiny, under both Snyk and npm.
 
