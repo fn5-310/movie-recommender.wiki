@@ -65,4 +65,6 @@ Counted from GitHub's review records, excluding reviews of your own PRs. A revie
 
 In this repository, @nikopeiris approved #72–#82 and @DL-Eng-Acc approved #84 (table above).
 
-Members not in this table have no recorded reviews yet. Please update this page as new pull requests and reviews are merged.
+Some reviews were left as ordinary PR comments rather than GitHub reviews, so they are not in the table: @Swal289 reviewed [Team1#9](https://github.com/Team1-SOFTENG310/movie-recommender/pull/9), [Team1#10](https://github.com/Team1-SOFTENG310/movie-recommender/pull/10) and [Team1#13](https://github.com/Team1-SOFTENG310/movie-recommender/pull/13) that way.
+
+Members not mentioned here have no recorded reviews yet. Please update this page as new pull requests and reviews are merged.
