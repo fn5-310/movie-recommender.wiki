@@ -1,4 +1,4 @@
-This page records Team1's A2 contributions, generated from GitHub data on 18 October 2026. It only lists what GitHub shows: pull requests and reviews. Work done in meetings or chat isn't included, so please add it to the [meeting minutes](Group-Meeting-Minutes) yourselves.
+This page records Team1's A2 contributions, generated from GitHub data on 19 October 2026. It only lists what GitHub shows: pull requests and reviews. Work done in meetings or chat isn't included, so please add it to the [meeting minutes](Group-Meeting-Minutes) yourselves.
 
 A2 work was developed in the team fork, [Team1-SOFTENG310/movie-recommender](https://github.com/Team1-SOFTENG310/movie-recommender), and is being brought into this repository by [#71](https://github.com/fn5-310/movie-recommender/pull/71). New A2 pull requests go directly to this repository (see CONTRIBUTING.md).
 
@@ -34,8 +34,17 @@ A2 work was developed in the team fork, [Team1-SOFTENG310/movie-recommender](htt
 - [Team1#5](https://github.com/Team1-SOFTENG310/movie-recommender/pull/5) Feature/backend ts migration (#16)
 
 ## Pull requests to this repository
-- [#71](https://github.com/fn5-310/movie-recommender/pull/71) Integrate Team1's A2 work from the team fork (@Gabeliu): open
-- [#72](https://github.com/fn5-310/movie-recommender/pull/72), [#73](https://github.com/fn5-310/movie-recommender/pull/73), [#74](https://github.com/fn5-310/movie-recommender/pull/74), [#75](https://github.com/fn5-310/movie-recommender/pull/75), [#76](https://github.com/fn5-310/movie-recommender/pull/76) (@Gabeliu): open, awaiting review
+All by @Gabeliu, open and awaiting review:
+- [#71](https://github.com/fn5-310/movie-recommender/pull/71) Integrate Team1's A2 work from the team fork
+- [#72](https://github.com/fn5-310/movie-recommender/pull/72) Graph key, hover highlighting and zoom controls
+- [#73](https://github.com/fn5-310/movie-recommender/pull/73) Search, filter and navigation bug fixes
+- [#74](https://github.com/fn5-310/movie-recommender/pull/74) Rate limit and cache for the AI endpoint
+- [#75](https://github.com/fn5-310/movie-recommender/pull/75) Refactor: saved search state in one module, 0 lint warnings
+- [#76](https://github.com/fn5-310/movie-recommender/pull/76) Contribution workflow documentation
+- [#78](https://github.com/fn5-310/movie-recommender/pull/78) Minor SonarCloud findings
+- [#80](https://github.com/fn5-310/movie-recommender/pull/80) Vulnerable dependency updates
+- [#81](https://github.com/fn5-310/movie-recommender/pull/81) Viewing history (#50)
+- [#82](https://github.com/fn5-310/movie-recommender/pull/82) Dark / Light / System themes (#51)
 
 ## Code reviews on other members' pull requests (team fork)
 Counted from GitHub's review records, excluding reviews of your own PRs. A review that only comments is counted separately from an approval or a change request.
