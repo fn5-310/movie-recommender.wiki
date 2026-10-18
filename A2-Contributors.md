@@ -1,6 +1,6 @@
-This page records Team1's A2 contributions, generated from GitHub data on 19 October 2026. It only lists what GitHub shows: pull requests and reviews. Work done in meetings or chat isn't included, so please add it to the [meeting minutes](Group-Meeting-Minutes) yourselves.
+This page records Team1's A2 contributions, generated from GitHub data, last updated 19 October 2026. It only lists what GitHub shows: pull requests and reviews. Work done in meetings or chat isn't included, so please add it to the [meeting minutes](Group-Meeting-Minutes) yourselves.
 
-A2 work was developed in the team fork, [Team1-SOFTENG310/movie-recommender](https://github.com/Team1-SOFTENG310/movie-recommender), and is being brought into this repository by [#71](https://github.com/fn5-310/movie-recommender/pull/71). New A2 pull requests go directly to this repository (see CONTRIBUTING.md).
+A2 work was developed in the team fork, [Team1-SOFTENG310/movie-recommender](https://github.com/Team1-SOFTENG310/movie-recommender), and reached this repository when [#80](https://github.com/fn5-310/movie-recommender/pull/80) was squash-merged (its branch was built on the team fork's `main`), so the integration PR [#71](https://github.com/fn5-310/movie-recommender/pull/71) was closed as no longer needed. New A2 pull requests go directly to this repository (see CONTRIBUTING.md).
 
 ## Merged pull requests in the team fork
 ### @DL-Eng-Acc
@@ -34,17 +34,23 @@ A2 work was developed in the team fork, [Team1-SOFTENG310/movie-recommender](htt
 - [Team1#5](https://github.com/Team1-SOFTENG310/movie-recommender/pull/5) Feature/backend ts migration (#16)
 
 ## Pull requests to this repository
-All by @Gabeliu, open and awaiting review:
-- [#71](https://github.com/fn5-310/movie-recommender/pull/71) Integrate Team1's A2 work from the team fork
-- [#72](https://github.com/fn5-310/movie-recommender/pull/72) Graph key, hover highlighting and zoom controls
-- [#73](https://github.com/fn5-310/movie-recommender/pull/73) Search, filter and navigation bug fixes
-- [#74](https://github.com/fn5-310/movie-recommender/pull/74) Rate limit and cache for the AI endpoint
-- [#75](https://github.com/fn5-310/movie-recommender/pull/75) Refactor: saved search state in one module, 0 lint warnings
-- [#76](https://github.com/fn5-310/movie-recommender/pull/76) Contribution workflow documentation
-- [#78](https://github.com/fn5-310/movie-recommender/pull/78) Minor SonarCloud findings
-- [#80](https://github.com/fn5-310/movie-recommender/pull/80) Vulnerable dependency updates
-- [#81](https://github.com/fn5-310/movie-recommender/pull/81) Viewing history (#50)
-- [#82](https://github.com/fn5-310/movie-recommender/pull/82) Dark / Light / System themes (#51)
+### Merged
+| PR | Author | Title | Approved by |
+|---|---|---|---|
+| [#72](https://github.com/fn5-310/movie-recommender/pull/72) | @Gabeliu | Graph key, hover highlighting and zoom controls | @nikopeiris |
+| [#73](https://github.com/fn5-310/movie-recommender/pull/73) | @Gabeliu | Search, filter and navigation bug fixes | @nikopeiris |
+| [#74](https://github.com/fn5-310/movie-recommender/pull/74) | @Gabeliu | Rate limit and cache for the AI endpoint | @nikopeiris |
+| [#75](https://github.com/fn5-310/movie-recommender/pull/75) | @Gabeliu | Refactor: saved search state in one module, 0 lint warnings | @nikopeiris |
+| [#76](https://github.com/fn5-310/movie-recommender/pull/76) | @Gabeliu | Contribution workflow documentation | @nikopeiris |
+| [#78](https://github.com/fn5-310/movie-recommender/pull/78) | @Gabeliu | Minor SonarCloud findings | @nikopeiris |
+| [#80](https://github.com/fn5-310/movie-recommender/pull/80) | @Gabeliu | Vulnerable dependency updates (brought in the team fork's work) | @nikopeiris |
+| [#81](https://github.com/fn5-310/movie-recommender/pull/81) | @Gabeliu | Viewing history (#50) | @nikopeiris |
+| [#82](https://github.com/fn5-310/movie-recommender/pull/82) | @Gabeliu | Dark / Light / System themes (#51) | @nikopeiris |
+| [#84](https://github.com/fn5-310/movie-recommender/pull/84) | @nikopeiris | Project wiki documentation | @DL-Eng-Acc |
+
+### Open, awaiting review
+- [#87](https://github.com/fn5-310/movie-recommender/pull/87) @Gabeliu Keep reading search pages when filters empty the first ones (#85)
+- [#88](https://github.com/fn5-310/movie-recommender/pull/88) @Gabeliu Clear SonarCloud findings, stray BOMs and the logged-out 401 (#86)
 
 ## Code reviews on other members' pull requests (team fork)
 Counted from GitHub's review records, excluding reviews of your own PRs. A review that only comments is counted separately from an approval or a change request.
@@ -56,5 +62,7 @@ Counted from GitHub's review records, excluding reviews of your own PRs. A revie
 | @WhoWhatWhereAmI | 5 | 4 | 0 | 5 | [#4](https://github.com/Team1-SOFTENG310/movie-recommender/pull/4), [#15](https://github.com/Team1-SOFTENG310/movie-recommender/pull/15), [#19](https://github.com/Team1-SOFTENG310/movie-recommender/pull/19), [#20](https://github.com/Team1-SOFTENG310/movie-recommender/pull/20), [#22](https://github.com/Team1-SOFTENG310/movie-recommender/pull/22) |
 | @imke11 | 2 | 1 | 1 | 1 | [#17](https://github.com/Team1-SOFTENG310/movie-recommender/pull/17), [#25](https://github.com/Team1-SOFTENG310/movie-recommender/pull/25) |
 | @nikopeiris | 2 | 3 | 0 | 0 | [#5](https://github.com/Team1-SOFTENG310/movie-recommender/pull/5), [#28](https://github.com/Team1-SOFTENG310/movie-recommender/pull/28) |
+
+In this repository, @nikopeiris approved #72–#82 and @DL-Eng-Acc approved #84 (table above).
 
 Members not in this table have no recorded reviews yet. Please update this page as new pull requests and reviews are merged.
